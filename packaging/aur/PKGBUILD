@@ -1,0 +1,19 @@
+# Maintainer: b1nku <bisto22@student.sdu.dk>
+_ghuser=b1nku
+pkgname=hypr-oled-shift
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Whole-screen pixel shift for Hyprland to reduce OLED burn-in and image retention'
+arch=('any')
+url="https://github.com/${_ghuser}/${pkgname}"
+license=('MIT')
+depends=('python' 'hyprland')
+source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
+sha256sums=('6bd1ce4c4f40a8197915381d8671936f9b75fc25a7d0586aa84d6a56c81df2df')
+
+package() {
+  cd "${pkgname}-${pkgver}"
+  install -Dm755 hypr-oled-shift "${pkgdir}/usr/bin/hypr-oled-shift"
+  install -Dm644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
+  install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

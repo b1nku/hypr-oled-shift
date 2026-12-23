@@ -26,9 +26,25 @@ works.
 
 ## Install
 
+It's a single file. Download it somewhere on your `PATH`:
+
 ```sh
-install -Dm755 hypr-oled-shift ~/.local/bin/hypr-oled-shift
+curl -Lo ~/.local/bin/hypr-oled-shift https://raw.githubusercontent.com/b1nku/hypr-oled-shift/main/hypr-oled-shift
+chmod +x ~/.local/bin/hypr-oled-shift
 ```
+
+**Arch-based systems**, as a proper package (installs to `/usr/bin`, removable
+with `pacman -R hypr-oled-shift`):
+
+```sh
+git clone https://github.com/b1nku/hypr-oled-shift
+cd hypr-oled-shift/packaging/aur
+makepkg -si
+```
+
+Not on the AUR yet: new AUR accounts are currently closed. If you have an AUR
+account and want to submit it, `packaging/aur/` has a ready `PKGBUILD` and
+`.SRCINFO`. Open an issue so we can coordinate.
 
 Start it with Hyprland.
 
