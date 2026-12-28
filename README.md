@@ -71,14 +71,14 @@ hypr-oled-shift demo         jump 12 px for 3 s, to see that it works
 hypr-oled-shift off          stop the daemon and remove the shift
 
 Options for run:
-  -r, --radius N             max shift each way in pixels, 1–8 (default 2)
-  -i, --interval MIN         minutes between steps, 1–120 (default 3)
+  -r, --radius N             max shift each way in pixels, 1-8 (default 2)
+  -i, --interval MIN         minutes between steps, 1-120 (default 3)
   --no-fullscreen-pause      keep shifting in fullscreen
   --force                    replace a screen shader set by something else
   -v, --verbose              log each change
 ```
 
-With the defaults the picture visits all 25 positions of a 5×5 square, one
+With the defaults the picture visits all 25 positions of a 5x5 square, one
 pixel per step, in a 2.4-hour cycle. Radius and interval are in **physical**
 pixels, independent of your scale factor.
 
